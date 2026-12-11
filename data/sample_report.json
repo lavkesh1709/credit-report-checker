@@ -1,0 +1,40 @@
+{
+  "report_date": "2026-12-01",
+  "bureau": "Sample Bureau (fake data)",
+  "customer": {
+    "name": "Ravi Kumar (fictional)",
+    "pan": "ABCDE1234F",
+    "phone": "9876543210",
+    "email": "ravi.kumar@example.com"
+  },
+  "accounts": [
+    {"id": "A1", "lender": "XYZ Bank", "type": "Personal Loan", "status": "Active",
+     "opened": "2022-03-01", "closed": null, "sanctioned": 200000, "balance": 90000,
+     "overdue": 0, "payment_history": ["OK", "OK", "OK", "OK", "OK", "OK"]},
+    {"id": "A2", "lender": "XYZ Bank", "type": "Personal Loan", "status": "Active",
+     "opened": "2022-03-01", "closed": null, "sanctioned": 200000, "balance": 90000,
+     "overdue": 0, "payment_history": ["OK", "OK", "OK", "OK", "OK", "OK"]},
+    {"id": "A3", "lender": "PQR Finance", "type": "Consumer Durable Loan", "status": "Active",
+     "opened": "2023-06-10", "closed": "2024-06-10", "sanctioned": 40000, "balance": 0,
+     "overdue": 0, "payment_history": ["OK", "OK", "OK", "OK", "OK", "OK"]},
+    {"id": "A4", "lender": "LMN Bank", "type": "Credit Card", "status": "Active",
+     "opened": "2021-01-15", "closed": null, "sanctioned": 100000, "balance": 35000,
+     "overdue": 12000, "payment_history": ["OK", "OK", "OK", "OK", "OK", "OK"]},
+    {"id": "A5", "lender": "DEF Housing", "type": "Home Loan", "status": "Active",
+     "opened": "2020-08-01", "closed": null, "sanctioned": 2500000, "balance": 1850000,
+     "overdue": 0, "payment_history": ["OK", "OK", "OK", "OK", "30", "OK"]},
+    {"id": "A6", "lender": "GHI Motors Finance", "type": "Auto Loan", "status": "Closed",
+     "opened": "2019-04-01", "closed": "2024-04-01", "sanctioned": 600000, "balance": 15000,
+     "overdue": 0, "payment_history": ["OK", "OK", "OK", "OK", "OK", "OK"]},
+    {"id": "A7", "lender": "STU Bank", "type": "Credit Card", "status": "Active",
+     "opened": "2024-02-20", "closed": null, "sanctioned": 50000, "balance": 61000,
+     "overdue": 0, "payment_history": ["OK", "OK", "OK", "OK", "OK", "OK"]}
+  ],
+  "enquiries": [
+    {"date": "2026-09-05", "lender": "ABC Finance", "purpose": "Personal Loan"},
+    {"date": "2026-09-28", "lender": "JKL Bank", "purpose": "Credit Card"},
+    {"date": "2026-10-15", "lender": "MNO Capital", "purpose": "Personal Loan"},
+    {"date": "2026-11-02", "lender": "ABC Finance", "purpose": "Personal Loan"},
+    {"date": "2025-03-10", "lender": "XYZ Bank", "purpose": "Home Loan"}
+  ]
+}

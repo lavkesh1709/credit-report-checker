@@ -1,0 +1,4 @@
+streamlit
+pandas
+# optional: only for the AI-written summary
+anthropic

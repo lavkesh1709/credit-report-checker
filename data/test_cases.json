@@ -1,0 +1,2378 @@
+[
+ {
+  "name": "case_00",
+  "planted": [],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 0"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "PQR Finance",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2023-04-05",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 34458,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "STU Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2018-01-01",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 262434,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "STU Bank",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2022-09-07",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 67281,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": []
+ },
+ {
+  "name": "case_01",
+  "planted": [],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 1"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "STU Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2021-01-25",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 74465,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "PQR Finance",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2020-04-25",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 184637,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "XYZ Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2021-06-20",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 15580,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "DEF Housing",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2023-02-13",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 8152,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A5",
+     "lender": "GHI Finance",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2024-06-19",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 50766,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A6",
+     "lender": "GHI Finance",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2018-05-03",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 39212,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": []
+ },
+ {
+  "name": "case_02",
+  "planted": [],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 2"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "DEF Housing",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2020-03-12",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 192108,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "GHI Finance",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2023-10-21",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 47382,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "DEF Housing",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2019-05-21",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 65052,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": []
+ },
+ {
+  "name": "case_03",
+  "planted": [],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 3"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "XYZ Bank",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2024-01-26",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 70472,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "LMN Bank",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2018-12-11",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 54020,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "GHI Finance",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2021-03-09",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 105852,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "PQR Finance",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2022-07-19",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 629280,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": []
+ },
+ {
+  "name": "case_04",
+  "planted": [
+   "wrong_amount",
+   "duplicate"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 4"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "DEF Housing",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2022-01-28",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 18771,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "GHI Finance",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2024-10-03",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 40781,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "STU Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2021-09-28",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 1280917,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "STU Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2023-11-11",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 9462,
+     "overdue": 95000,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "30"
+     ]
+    },
+    {
+     "id": "A5",
+     "lender": "DEF Housing",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2022-01-28",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 18771,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "overdue_mismatch",
+    "account_id": "A4"
+   },
+   {
+    "check": "duplicate_account",
+    "account_id": "A5"
+   }
+  ]
+ },
+ {
+  "name": "case_05",
+  "planted": [
+   "addon_card",
+   "closed_active"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 5"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "GHI Finance",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2023-09-25",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 12146,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "GHI Finance",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2024-11-17",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 29358,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "LMN Bank",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2020-09-01",
+     "closed": "2025-06-30",
+     "sanctioned": 100000,
+     "balance": 57915,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "XYZ Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2018-05-08",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 73170,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A5",
+     "lender": "XYZ Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2018-02-25",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 789247,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A6",
+     "lender": "GHI Finance",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2019-09-06",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 31204,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A7",
+     "lender": "STU Bank",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2019-12-10",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 209596,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A8",
+     "lender": "STU Bank",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2019-12-10",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 209596,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "closed_but_active",
+    "account_id": "A3"
+   }
+  ]
+ },
+ {
+  "name": "case_06",
+  "planted": [
+   "wrong_amount",
+   "closed_balance"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 6"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "XYZ Bank",
+     "type": "Credit Card",
+     "status": "Closed",
+     "opened": "2021-04-03",
+     "closed": "2025-06-30",
+     "sanctioned": 1500000,
+     "balance": 555702,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "LMN Bank",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2022-04-01",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 235191,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "XYZ Bank",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2019-06-03",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 25566,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "DEF Housing",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2023-09-05",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 135736,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A5",
+     "lender": "DEF Housing",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2022-08-26",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 638471,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A6",
+     "lender": "GHI Finance",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2018-06-14",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 21444,
+     "overdue": 95000,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "30"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "overdue_mismatch",
+    "account_id": "A6"
+   },
+   {
+    "check": "closed_but_active",
+    "account_id": "A1"
+   }
+  ]
+ },
+ {
+  "name": "case_07",
+  "planted": [
+   "duplicate"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 7"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "GHI Finance",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2021-02-08",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 12663,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "LMN Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2021-03-09",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 705153,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "STU Bank",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2021-01-21",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 44971,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "GHI Finance",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2021-02-08",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 12663,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "duplicate_account",
+    "account_id": "A4"
+   }
+  ]
+ },
+ {
+  "name": "case_08",
+  "planted": [
+   "closed_active"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 8"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "DEF Housing",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2019-08-07",
+     "closed": "2025-06-30",
+     "sanctioned": 100000,
+     "balance": 79172,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "DEF Housing",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2019-07-09",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 42060,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "DEF Housing",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2020-11-23",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 244668,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "closed_but_active",
+    "account_id": "A1"
+   }
+  ]
+ },
+ {
+  "name": "case_09",
+  "planted": [
+   "closed_balance",
+   "overdue_no_late"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 9"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "STU Bank",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2018-01-24",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 35088,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "DEF Housing",
+     "type": "Consumer Durable Loan",
+     "status": "Closed",
+     "opened": "2022-09-06",
+     "closed": "2025-06-30",
+     "sanctioned": 50000,
+     "balance": 7275,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "LMN Bank",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2018-10-03",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 960255,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "XYZ Bank",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2021-04-19",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 57561,
+     "overdue": 8000,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A5",
+     "lender": "DEF Housing",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2018-10-17",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 529643,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "closed_but_active",
+    "account_id": "A2"
+   },
+   {
+    "check": "overdue_mismatch",
+    "account_id": "A4"
+   }
+  ]
+ },
+ {
+  "name": "case_10",
+  "planted": [
+   "overdue_no_late"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 10"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "LMN Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2021-08-11",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 168642,
+     "overdue": 8000,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "DEF Housing",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2018-10-04",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 7930,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "PQR Finance",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2022-06-03",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 80341,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "LMN Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2020-09-23",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 68402,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "overdue_mismatch",
+    "account_id": "A1"
+   }
+  ]
+ },
+ {
+  "name": "case_11",
+  "planted": [
+   "over_sanctioned"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 11"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "PQR Finance",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2019-02-24",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 65000,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "STU Bank",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2020-12-11",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 52575,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "DEF Housing",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2022-01-03",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 121485,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "XYZ Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2018-03-21",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 176767,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A5",
+     "lender": "DEF Housing",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2023-12-14",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 54872,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "balance_above_sanctioned",
+    "account_id": "A1"
+   }
+  ]
+ },
+ {
+  "name": "case_12",
+  "planted": [
+   "enquiries",
+   "over_sanctioned"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 12"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "XYZ Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2022-10-18",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 115000,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "PQR Finance",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2018-01-12",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 26806,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "XYZ Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2023-09-28",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 42510,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    },
+    {
+     "date": "2026-09-01",
+     "lender": "Some Lender"
+    },
+    {
+     "date": "2026-09-20",
+     "lender": "Some Lender"
+    },
+    {
+     "date": "2026-10-10",
+     "lender": "Some Lender"
+    },
+    {
+     "date": "2026-11-01",
+     "lender": "Some Lender"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "too_many_enquiries",
+    "account_id": "ENQUIRIES"
+   },
+   {
+    "check": "balance_above_sanctioned",
+    "account_id": "A1"
+   }
+  ]
+ },
+ {
+  "name": "case_13",
+  "planted": [
+   "date"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 13"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "LMN Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2024-01-06",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 68925,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "DEF Housing",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2024-05-06",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 145979,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "XYZ Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2021-04-07",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 37663,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "PQR Finance",
+     "type": "Credit Card",
+     "status": "Closed",
+     "opened": "2020-04-01",
+     "closed": "2017-01-01",
+     "sanctioned": 500000,
+     "balance": 0,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "date_error",
+    "account_id": "A4"
+   }
+  ]
+ },
+ {
+  "name": "case_14",
+  "planted": [
+   "duplicate"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 14"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "XYZ Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2024-06-21",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 101504,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "XYZ Bank",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2020-05-06",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 846707,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "XYZ Bank",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2018-07-12",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 136567,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "STU Bank",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2021-02-13",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 163920,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A5",
+     "lender": "XYZ Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2020-01-17",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 84046,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A6",
+     "lender": "XYZ Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2020-01-17",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 84046,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "duplicate_account",
+    "account_id": "A6"
+   }
+  ]
+ },
+ {
+  "name": "case_15",
+  "planted": [
+   "closed_active",
+   "enquiries"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 15"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "XYZ Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2021-10-11",
+     "closed": "2025-06-30",
+     "sanctioned": 200000,
+     "balance": 126141,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "PQR Finance",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2023-05-22",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 21335,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "PQR Finance",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2023-03-07",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 218178,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "GHI Finance",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2023-10-19",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 170379,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    },
+    {
+     "date": "2026-09-01",
+     "lender": "Some Lender"
+    },
+    {
+     "date": "2026-09-20",
+     "lender": "Some Lender"
+    },
+    {
+     "date": "2026-10-10",
+     "lender": "Some Lender"
+    },
+    {
+     "date": "2026-11-01",
+     "lender": "Some Lender"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "closed_but_active",
+    "account_id": "A1"
+   },
+   {
+    "check": "too_many_enquiries",
+    "account_id": "ENQUIRIES"
+   }
+  ]
+ },
+ {
+  "name": "case_16",
+  "planted": [
+   "closed_balance"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 16"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "STU Bank",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2021-11-11",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 47199,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "LMN Bank",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2023-08-26",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 410472,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "XYZ Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2023-09-22",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 60635,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "LMN Bank",
+     "type": "Home Loan",
+     "status": "Closed",
+     "opened": "2018-04-26",
+     "closed": "2025-06-30",
+     "sanctioned": 200000,
+     "balance": 51860,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A5",
+     "lender": "LMN Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2018-10-28",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 35739,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "closed_but_active",
+    "account_id": "A4"
+   }
+  ]
+ },
+ {
+  "name": "case_17",
+  "planted": [
+   "overdue_no_late"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 17"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "GHI Finance",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2019-08-13",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 442781,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "XYZ Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2024-04-06",
+     "closed": null,
+     "sanctioned": 50000,
+     "balance": 37164,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "XYZ Bank",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2021-04-28",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 295630,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "DEF Housing",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2024-09-20",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 35383,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A5",
+     "lender": "GHI Finance",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2022-07-27",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 412741,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A6",
+     "lender": "GHI Finance",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2019-08-09",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 350710,
+     "overdue": 8000,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "overdue_mismatch",
+    "account_id": "A6"
+   }
+  ]
+ },
+ {
+  "name": "case_18",
+  "planted": [
+   "over_sanctioned",
+   "closed_balance"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 18"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "GHI Finance",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2021-05-15",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 242980,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "PQR Finance",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2019-06-18",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 32892,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "DEF Housing",
+     "type": "Credit Card",
+     "status": "Active",
+     "opened": "2019-12-07",
+     "closed": null,
+     "sanctioned": 100000,
+     "balance": 115000,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "STU Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2020-07-02",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 132733,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A5",
+     "lender": "STU Bank",
+     "type": "Personal Loan",
+     "status": "Closed",
+     "opened": "2021-10-13",
+     "closed": "2025-06-30",
+     "sanctioned": 500000,
+     "balance": 240791,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "balance_above_sanctioned",
+    "account_id": "A3"
+   },
+   {
+    "check": "closed_but_active",
+    "account_id": "A5"
+   }
+  ]
+ },
+ {
+  "name": "case_19",
+  "planted": [
+   "enquiries"
+  ],
+  "report": {
+   "report_date": "2026-12-01",
+   "customer": {
+    "name": "Test Customer 19"
+   },
+   "accounts": [
+    {
+     "id": "A1",
+     "lender": "GHI Finance",
+     "type": "Consumer Durable Loan",
+     "status": "Active",
+     "opened": "2023-10-08",
+     "closed": null,
+     "sanctioned": 1500000,
+     "balance": 735875,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A2",
+     "lender": "DEF Housing",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2021-07-11",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 127019,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A3",
+     "lender": "LMN Bank",
+     "type": "Auto Loan",
+     "status": "Active",
+     "opened": "2023-03-20",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 263649,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A4",
+     "lender": "STU Bank",
+     "type": "Personal Loan",
+     "status": "Active",
+     "opened": "2022-02-21",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 221445,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A5",
+     "lender": "XYZ Bank",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2019-07-11",
+     "closed": null,
+     "sanctioned": 500000,
+     "balance": 134664,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    },
+    {
+     "id": "A6",
+     "lender": "DEF Housing",
+     "type": "Home Loan",
+     "status": "Active",
+     "opened": "2020-07-09",
+     "closed": null,
+     "sanctioned": 200000,
+     "balance": 153585,
+     "overdue": 0,
+     "payment_history": [
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK",
+      "OK"
+     ]
+    }
+   ],
+   "enquiries": [
+    {
+     "date": "2026-03-15",
+     "lender": "XYZ Bank"
+    },
+    {
+     "date": "2026-09-01",
+     "lender": "Some Lender"
+    },
+    {
+     "date": "2026-09-20",
+     "lender": "Some Lender"
+    },
+    {
+     "date": "2026-10-10",
+     "lender": "Some Lender"
+    },
+    {
+     "date": "2026-11-01",
+     "lender": "Some Lender"
+    }
+   ]
+  },
+  "expected": [
+   {
+    "check": "too_many_enquiries",
+    "account_id": "ENQUIRIES"
+   }
+  ]
+ }
+]
