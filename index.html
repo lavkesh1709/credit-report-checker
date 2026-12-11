@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Credit Report Checker - live demo</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.css" />
+  </head>
+  <body>
+    <!-- Runs the same Streamlit app (app.py) fully in the browser via stlite/Pyodide.
+         No server, and no data leaves the visitor's browser. First load takes ~20-40 seconds. -->
+    <div id="root"></div>
+    <script type="module">
+      import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.js";
+      mount(
+        {
+          requirements: ["pandas"],
+          entrypoint: "app.py",
+          files: {
+            "app.py": { url: "./app.py" },
+            "checks.py": { url: "./checks.py" },
+            "masking.py": { url: "./masking.py" },
+            "summary.py": { url: "./summary.py" },
+            "data/sample_report.json": { url: "./data/sample_report.json" },
+          },
+          streamlitConfig: { "client.toolbarMode": "viewer" },
+        },
+        document.getElementById("root"),
+      );
+    </script>
+  </body>
+</html>

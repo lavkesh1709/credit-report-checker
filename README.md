@@ -4,6 +4,9 @@ A small prototype that helps a credit advisor read a customer's credit report fa
 It flags likely errors, shows the exact line behind each flag, and drafts a dispute letter.
 **The advisor makes every final decision.**
 
+**▶ Live demo: https://lavkesh1709.github.io/credit-report-checker/**
+(Runs fully in your browser, no install. The first load takes about 20–40 seconds while Python loads.)
+
 > All data in this repo is fake. Never upload a real person's credit report.
 
 ## The problem
