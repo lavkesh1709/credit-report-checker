@@ -5,7 +5,7 @@ It flags likely errors, shows the exact line behind each flag, and drafts a disp
 **The advisor makes every final decision.**
 
 **▶ Live demo: https://lavkesh1709.github.io/credit-report-checker/**
-(Runs fully in your browser, no install. The first load takes about 20–40 seconds while Python loads.)
+(Loads instantly and runs fully in your browser. Nothing you upload leaves your computer.)
 
 > All data in this repo is fake. Never upload a real person's credit report.
 
@@ -33,7 +33,12 @@ report (JSON) -> mask PAN/phone/email -> 6 rule-based checks -> issues ranked by
 | Too many enquiries | 4 or more hard enquiries within 90 days | Medium |
 | Date error | Closed before opened, or opened after the report date | Low |
 
-## Run it
+## Two ways to run it
+
+- **Live demo (`index.html` + `checks.js`):** a lightweight JavaScript version of the same checks,
+  hosted on GitHub Pages so it opens in under a second. `tests/test_js_parity.py` checks that it
+  gives exactly the same results as the Python code on all 21 reports.
+- **Streamlit app (`app.py`):** the Python version, with the optional AI summary. Run it locally:
 
 ```bash
 python -m venv .venv
@@ -101,6 +106,7 @@ This is why every flag goes to a human with its evidence line, and is never auto
 ## Files
 
 ```
+index.html, checks.js  live demo (JavaScript port of the checks, for GitHub Pages)
 app.py                 Streamlit UI
 checks.py              the 6 rule-based checks
 masking.py             PAN / phone / email masking
@@ -110,4 +116,5 @@ data/sample_report.json
 data/test_cases.json   20 reports with planted errors + answer key
 data/make_test_cases.py
 tests/test_checks.py
+tests/test_js_parity.py  JavaScript and Python give identical results
 ```

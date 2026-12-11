@@ -1,32 +1,182 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>Credit Report Checker - live demo</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.css" />
-  </head>
-  <body>
-    <!-- Runs the same Streamlit app (app.py) fully in the browser via stlite/Pyodide.
-         No server, and no data leaves the visitor's browser. First load takes ~20-40 seconds. -->
-    <div id="root"></div>
-    <script type="module">
-      import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.js";
-      mount(
-        {
-          requirements: ["pandas"],
-          entrypoint: "app.py",
-          files: {
-            "app.py": { url: "./app.py" },
-            "checks.py": { url: "./checks.py" },
-            "masking.py": { url: "./masking.py" },
-            "summary.py": { url: "./summary.py" },
-            "data/sample_report.json": { url: "./data/sample_report.json" },
-          },
-          streamlitConfig: { "client.toolbarMode": "viewer" },
-        },
-        document.getElementById("root"),
-      );
-    </script>
-  </body>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Credit Report Checker - live demo</title>
+<style>
+  :root { --ink:#1f2430; --muted:#6b7280; --line:#e5e7eb; --bg:#f7f8fa;
+          --high:#b42318; --high-bg:#fef3f2; --med:#b54708; --med-bg:#fffaeb;
+          --low:#175cd3; --low-bg:#eff8ff; --accent:#2f5bea; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:1100px; margin:0 auto; padding:32px 20px 60px; }
+  h1 { margin:0 0 4px; font-size:30px; }
+  h2 { font-size:19px; margin:32px 0 12px; }
+  .sub { color:var(--muted); margin:0 0 20px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:16px 18px; }
+  .controls { display:flex; flex-wrap:wrap; gap:16px; align-items:center; }
+  .controls label { cursor:pointer; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; }
+  .metric .k { color:var(--muted); font-size:13px; }
+  .metric .v { font-size:22px; font-weight:600; overflow-wrap:anywhere; }
+  .metric.high .v { color:var(--high); } .metric.medium .v { color:var(--med); } .metric.low .v { color:var(--low); }
+  table { width:100%; border-collapse:collapse; background:#fff; font-size:14px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:#f9fafb; color:var(--muted); font-weight:600; font-size:13px; }
+  .tablewrap { overflow-x:auto; border:1px solid var(--line); border-radius:10px; }
+  .badge { display:inline-block; padding:1px 8px; border-radius:999px; font-size:12px; font-weight:600; }
+  .badge.High { color:var(--high); background:var(--high-bg); }
+  .badge.Medium { color:var(--med); background:var(--med-bg); }
+  .badge.Low { color:var(--low); background:var(--low-bg); }
+  code.ev { font-size:12px; color:#374151; background:#f3f4f6; padding:2px 4px; border-radius:4px; overflow-wrap:anywhere; }
+  pre { white-space:pre-wrap; margin:0; font:13px/1.55 ui-monospace,Consolas,monospace; }
+  details { background:#fff; border:1px solid var(--line); border-radius:10px; margin-bottom:8px; }
+  summary { cursor:pointer; padding:10px 14px; font-weight:500; }
+  details > .body { padding:0 14px 14px; }
+  button { font:inherit; font-size:13px; padding:4px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; margin-top:8px; }
+  .controls button { margin-top:0; }
+  [hidden] { display:none !important; }
+  .note { background:var(--med-bg); border:1px solid #fedf89; color:#7a2e0e; border-radius:10px; padding:12px 16px; margin-top:28px; }
+  .error { background:var(--high-bg); border:1px solid #fecdca; color:var(--high); border-radius:10px; padding:12px 16px; }
+  .ok { background:#ecfdf3; border:1px solid #abefc6; color:#067647; border-radius:10px; padding:12px 16px; }
+  footer { margin-top:28px; color:var(--muted); font-size:13px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Credit Report Checker</h1>
+  <p class="sub">Prototype: flags likely errors in a credit report so an advisor can review it faster.
+    Uses fake data only. Runs entirely in your browser, and nothing is uploaded anywhere.</p>
+
+  <div class="card controls">
+    <strong>Report:</strong>
+    <label><input type="radio" name="src" value="sample" checked /> Use sample report</label>
+    <label><input type="radio" name="src" value="upload" /> Upload JSON</label>
+    <button id="pick" hidden>Choose file…</button>
+    <input type="file" id="file" accept=".json,application/json" hidden />
+  </div>
+
+  <div id="out"></div>
+
+  <footer>
+    Source code, tests and evaluation (precision / recall / F1):
+    <a href="https://github.com/lavkesh1709/credit-report-checker">github.com/lavkesh1709/credit-report-checker</a>.
+    The same checks also run as a Streamlit app (<code>streamlit run app.py</code>).
+  </footer>
+</main>
+
+<script src="checks.js"></script>
+<script>
+  const out = document.getElementById("out");
+  const fileInput = document.getElementById("file");
+  const pickBtn = document.getElementById("pick");
+  pickBtn.onclick = () => fileInput.click();
+
+  // Small helper to build DOM nodes. Text is always set via textContent, so uploaded data can't inject HTML.
+  function el(tag, attrs = {}, ...children) {
+    const node = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (k === "text") node.textContent = v; else node.setAttribute(k, v);
+    }
+    for (const c of children) node.append(c);
+    return node;
+  }
+
+  function metric(label, value, cls = "") {
+    return el("div", { class: "card metric " + cls },
+      el("div", { class: "k", text: label }), el("div", { class: "v", text: String(value) }));
+  }
+
+  function table(headers, rows) {
+    const t = el("table");
+    t.append(el("thead", {}, el("tr", {}, ...headers.map((h) => el("th", { text: h })))));
+    const tb = el("tbody");
+    rows.forEach((cells) => tb.append(el("tr", {}, ...cells.map((c) =>
+      c instanceof Node ? el("td", {}, c) : el("td", { text: c == null ? "" : String(c) })))));
+    t.append(tb);
+    return el("div", { class: "tablewrap" }, t);
+  }
+
+  function render(report) {
+    out.replaceChildren();
+    const c = report.customer || {};
+    out.append(el("h2", { text: "Customer (masked)" }), el("div", { class: "grid" },
+      metric("Name", c.name || "-"), metric("PAN", c.pan ? CRC.maskPan(c.pan) : "-"),
+      metric("Phone", c.phone ? CRC.maskPhone(c.phone) : "-"), metric("Report date", report.report_date || "-")));
+
+    const accounts = report.accounts || [];
+    out.append(el("details", { style: "margin-top:12px" }, el("summary", { text: `Accounts in this report (${accounts.length})` }),
+      el("div", { class: "body" }, table(
+        ["ID", "Lender", "Type", "Status", "Opened", "Closed", "Sanctioned", "Balance", "Overdue", "Payment history"],
+        accounts.map((a) => [a.id, a.lender, a.type, a.status, a.opened, a.closed, a.sanctioned,
+          a.balance, a.overdue, (a.payment_history || []).join(" ")])))));
+
+    const issues = CRC.runAllChecks(report);
+    const n = (s) => issues.filter((i) => i.severity === s).length;
+    out.append(el("h2", { text: "Flagged issues" }), el("div", { class: "grid" },
+      metric("High", n("High"), "high"), metric("Medium", n("Medium"), "medium"), metric("Low", n("Low"), "low")));
+
+    if (issues.length) {
+      out.append(el("div", { style: "margin-top:12px" }, table(
+        ["Severity", "Issue", "Account", "Reason", "Evidence (report line)"],
+        issues.map((i) => [el("span", { class: "badge " + i.severity, text: i.severity }),
+          CRC.CHECK_TITLES[i.check], i.account_id, i.reason, el("code", { class: "ev", text: i.evidence })]))));
+    } else {
+      out.append(el("div", { class: "ok", style: "margin-top:12px", text: "No issues found by the automated checks." }));
+    }
+
+    out.append(el("h2", { text: "Summary for the advisor" }),
+      el("div", { class: "card" }, el("pre", { text: CRC.templateSummary(issues) })));
+
+    if (issues.length) {
+      out.append(el("h2", { text: "Draft dispute letters" }));
+      issues.forEach((i, k) => {
+        const text = CRC.templateDispute(i, report);
+        const btn = el("button", { text: "Copy" });
+        btn.onclick = () => navigator.clipboard.writeText(text).then(() => (btn.textContent = "Copied"));
+        out.append(el("details", {}, el("summary", { text: `${k + 1}. ${CRC.CHECK_TITLES[i.check]} - ${i.account_id}` }),
+          el("div", { class: "body" }, el("pre", { text }), btn)));
+      });
+    }
+
+    out.append(el("div", { class: "note", text:
+      "Human in the loop: these are automated flags. An advisor must check each one against the evidence " +
+      "and the customer's documents before anything is sent. No score outcome is promised." }));
+  }
+
+  function showError(msg) {
+    out.replaceChildren(el("h2", { text: " " }), el("div", { class: "error", text: msg }));
+  }
+
+  function loadSample() {
+    fetch("data/sample_report.json").then((r) => r.json()).then(render)
+      .catch((e) => showError("Could not load the sample report: " + e));
+  }
+
+  document.querySelectorAll("input[name=src]").forEach((r) => r.addEventListener("change", () => {
+    pickBtn.hidden = r.value !== "upload";
+    if (r.value === "sample") loadSample();
+    if (r.value === "upload") {
+      out.replaceChildren(el("h2", { text: " " }), el("div", { class: "card",
+        text: "Choose a .json report in the same format as data/sample_report.json." }));
+      fileInput.click();
+    }
+  }));
+
+  fileInput.addEventListener("change", () => {
+    const f = fileInput.files[0];
+    if (!f) return;
+    f.text().then((t) => {
+      let report;
+      try { report = JSON.parse(t); } catch (e) { return showError("Could not read that file as JSON: " + e.message); }
+      try { render(report); } catch (e) { showError("That JSON doesn't match the expected report format: " + e.message); }
+    });
+    fileInput.value = "";
+  });
+
+  loadSample();
+</script>
+</body>
 </html>
